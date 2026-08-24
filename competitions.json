@@ -1,0 +1,522 @@
+[
+  {
+    "id": "robotics-th-champ-2026",
+    "name": "Thailand Robotics Championship 2026",
+    "organizer": "สมาคมหุ่นยนต์แห่งประเทศไทย",
+    "category": "Academic",
+    "field": "robotics",
+    "fieldLabelTH": "หุ่นยนต์",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "Middle School",
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-online",
+    "coverImage": "assets/competitions/robotics-th-champ-2026/cover.svg",
+    "logo": "assets/competitions/robotics-th-champ-2026/logo.svg",
+    "competitionDate": "2026-10-06",
+    "registrationDeadline": "2026-09-15T23:59:00",
+    "description": "การแข่งขันออกแบบและประกอบหุ่นยนต์ระดับประเทศ เปิดรับทีมนักเรียนมัธยมทั่วประเทศไทย ชิงถ้วยพระราชทานและทุนการศึกษา",
+    "eligibility": "เปิดรับ: มัธยมต้น, มัธยมปลาย",
+    "officialWebsite": "https://www.thailandrobotics.example.org",
+    "tags": [
+      "หุ่นยนต์",
+      "STEM",
+      "ทีม",
+      "ประเทศไทย"
+    ],
+    "featured": true,
+    "timeline": [
+      {
+        "label": "เปิดรับสมัคร",
+        "date": "1 ส.ค. 2569"
+      },
+      {
+        "label": "ปิดรับสมัคร",
+        "date": "15 ก.ย. 2569"
+      },
+      {
+        "label": "รอบคัดเลือก",
+        "date": "1 ต.ค. 2569"
+      },
+      {
+        "label": "รอบชิงชนะเลิศ",
+        "date": "20 ต.ค. 2569"
+      }
+    ],
+    "prizes": "ถ้วยพระราชทาน พร้อมทุนการศึกษารวมมูลค่า 200,000 บาท สำหรับ 3 ทีมที่ได้คะแนนสูงสุด",
+    "rules": "ทีมละไม่เกิน 4 คน หุ่นยนต์ต้องประกอบขึ้นเองทั้งหมดภายในระยะเวลาที่กำหนด ห้ามใช้ชุดหุ่นยนต์สำเร็จรูป"
+  },
+  {
+    "id": "intl-science-olympiad",
+    "name": "International Science Olympiad",
+    "organizer": "International Science Olympiad Board",
+    "category": "Academic",
+    "field": "science",
+    "fieldLabelTH": "วิทยาศาสตร์",
+    "country": "สหรัฐอเมริกา",
+    "locationFilter": "International",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "High School"
+    ],
+    "mode": "Online",
+    "modeLabel": "Online",
+    "badgeClass": "badge-online",
+    "coverImage": "assets/competitions/intl-science-olympiad/cover.svg",
+    "logo": "assets/competitions/intl-science-olympiad/logo.svg",
+    "competitionDate": "2026-10-21",
+    "registrationDeadline": "2026-09-30T23:59:00",
+    "description": "โอลิมปิกวิชาวิทยาศาสตร์ระดับนานาชาติ ทดสอบความรู้ฟิสิกส์ เคมี และชีววิทยาแบบเข้มข้น เปิดรับผู้เข้าแข่งขันจากทั่วโลก",
+    "eligibility": "เปิดรับ: มัธยมปลาย",
+    "officialWebsite": "https://www.intlscienceolympiad.example.org",
+    "tags": [
+      "วิทยาศาสตร์",
+      "โอลิมปิก",
+      "นานาชาติ",
+      "ฟิสิกส์",
+      "เคมี",
+      "ชีววิทยา"
+    ],
+    "featured": true
+  },
+  {
+    "id": "asean-basketball-youth-cup",
+    "name": "ASEAN Basketball Youth Cup",
+    "organizer": "ASEAN School Sports Council",
+    "category": "Sports",
+    "field": "basketball",
+    "fieldLabelTH": "บาสเกตบอล",
+    "country": "สิงคโปร์",
+    "locationFilter": "International",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "Middle School",
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/asean-basketball-youth-cup/cover.svg",
+    "logo": "assets/competitions/asean-basketball-youth-cup/logo.svg",
+    "competitionDate": "2026-10-31",
+    "registrationDeadline": "2026-10-10T23:59:00",
+    "description": "การแข่งขันบาสเกตบอลเยาวชนระดับอาเซียน รวมทีมเยาวชนจากหลายประเทศเพื่อชิงแชมป์ภูมิภาค",
+    "eligibility": "เปิดรับ: มัธยมต้น, มัธยมปลาย",
+    "officialWebsite": "https://www.aseanbasketballcup.example.org",
+    "tags": [
+      "บาสเกตบอล",
+      "กีฬา",
+      "อาเซียน",
+      "เยาวชน",
+      "ทีม"
+    ],
+    "featured": true
+  },
+  {
+    "id": "global-coding-challenge",
+    "name": "Global Coding Challenge",
+    "organizer": "Global Coding Challenge Foundation",
+    "category": "Academic",
+    "field": "programming",
+    "fieldLabelTH": "Programming",
+    "country": "เยอรมนี",
+    "locationFilter": "International",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "High School",
+      "University"
+    ],
+    "mode": "Online",
+    "modeLabel": "Online",
+    "badgeClass": "badge-online",
+    "coverImage": "assets/competitions/global-coding-challenge/cover.svg",
+    "logo": "assets/competitions/global-coding-challenge/logo.svg",
+    "competitionDate": "2026-11-26",
+    "registrationDeadline": "2026-11-05T23:59:00",
+    "description": "การแข่งขันเขียนโปรแกรมออนไลน์ระดับโลก ท้าทายทักษะอัลกอริทึมและการแก้ปัญหาเชิงคำนวณ",
+    "eligibility": "เปิดรับ: มัธยมปลาย, มหาวิทยาลัย",
+    "officialWebsite": "https://www.globalcodingchallenge.example.org",
+    "tags": [
+      "Programming",
+      "โค้ดดิ้ง",
+      "อัลกอริทึม",
+      "ออนไลน์"
+    ],
+    "featured": true
+  },
+  {
+    "id": "national-swimming-championship",
+    "name": "National Swimming Championship",
+    "organizer": "สมาคมกีฬาว่ายน้ำแห่งประเทศไทย",
+    "category": "Sports",
+    "field": "swimming",
+    "fieldLabelTH": "ว่ายน้ำ",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "Primary",
+      "Middle School",
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/national-swimming-championship/cover.svg",
+    "logo": "assets/competitions/national-swimming-championship/logo.svg",
+    "competitionDate": "2026-12-11",
+    "registrationDeadline": "2026-11-20T23:59:00",
+    "description": "การแข่งขันว่ายน้ำชิงแชมป์ประเทศไทย เปิดรับนักกีฬาทุกระดับชั้น ชิงถ้วยรางวัลและสถิติแห่งชาติ",
+    "eligibility": "เปิดรับ: ประถมศึกษา, มัธยมต้น, มัธยมปลาย",
+    "officialWebsite": "https://www.thaiswimming.example.org",
+    "tags": [
+      "ว่ายน้ำ",
+      "กีฬาทางน้ำ",
+      "ประเทศไทย"
+    ],
+    "featured": true
+  },
+  {
+    "id": "world-math-challenge",
+    "name": "World Math Challenge",
+    "organizer": "World Math Challenge Committee",
+    "category": "Academic",
+    "field": "mathematics",
+    "fieldLabelTH": "คณิตศาสตร์",
+    "country": "สหราชอาณาจักร",
+    "locationFilter": "International",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "High School"
+    ],
+    "mode": "Online",
+    "modeLabel": "Online",
+    "badgeClass": "badge-online",
+    "coverImage": "assets/competitions/world-math-challenge/cover.svg",
+    "logo": "assets/competitions/world-math-challenge/logo.svg",
+    "competitionDate": "2026-12-22",
+    "registrationDeadline": "2026-12-01T23:59:00",
+    "description": "การแข่งขันคณิตศาสตร์ระดับโลก ท้าทายโจทย์ยากระดับสูงจากทั่วทุกมุมโลก",
+    "eligibility": "เปิดรับ: มัธยมปลาย",
+    "officialWebsite": "https://www.worldmathchallenge.example.org",
+    "tags": [
+      "คณิตศาสตร์",
+      "โจทย์ยาก",
+      "นานาชาติ"
+    ],
+    "featured": true,
+    "timeline": [
+      {
+        "label": "เปิดรับสมัคร",
+        "date": "1 ก.ย. 2569"
+      },
+      {
+        "label": "ปิดรับสมัคร",
+        "date": "1 ธ.ค. 2569"
+      },
+      {
+        "label": "สอบรอบแรก (ออนไลน์)",
+        "date": "10 ธ.ค. 2569"
+      }
+    ],
+    "prizes": "ประกาศนียบัตรระดับนานาชาติ และสิทธิ์เข้าค่ายอบรมคณิตศาสตร์ขั้นสูง",
+    "rules": "ผู้เข้าแข่งขันทำข้อสอบคนเดียว ห้ามใช้เครื่องคิดเลขหรือเอกสารช่วย"
+  },
+  {
+    "id": "imo-2027",
+    "name": "International Mathematical Olympiad",
+    "organizer": "International Mathematical Olympiad Board",
+    "category": "Academic",
+    "field": "mathematics",
+    "fieldLabelTH": "คณิตศาสตร์",
+    "country": "ประเทศญี่ปุ่น",
+    "locationFilter": "International",
+    "format": "Individual",
+    "status": "upcoming",
+    "educationLevel": [
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/imo-2027/cover.svg",
+    "logo": "assets/competitions/imo-2027/logo.svg",
+    "competitionDate": "2027-02-02",
+    "registrationDeadline": "2027-01-12T23:59:00",
+    "description": "การแข่งขันคณิตศาสตร์โอลิมปิกระดับนานาชาติที่เก่าแก่และมีชื่อเสียงที่สุด รวมนักเรียนมัธยมปลายจากกว่า 100 ประเทศ",
+    "eligibility": "เปิดรับ: มัธยมปลาย",
+    "officialWebsite": "https://www.imo-official.example.org",
+    "tags": [
+      "คณิตศาสตร์",
+      "โอลิมปิก",
+      "IMO",
+      "นานาชาติ"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thailand-math-competition",
+    "name": "Thailand Mathematics Competition",
+    "organizer": "สมาคมคณิตศาสตร์แห่งประเทศไทย",
+    "category": "Academic",
+    "field": "mathematics",
+    "fieldLabelTH": "คณิตศาสตร์",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "Middle School",
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/thailand-math-competition/cover.svg",
+    "logo": "assets/competitions/thailand-math-competition/logo.svg",
+    "competitionDate": "2026-09-29",
+    "registrationDeadline": "2026-09-08T23:59:00",
+    "description": "การแข่งขันคณิตศาสตร์ระดับประเทศ เปิดรับนักเรียนมัธยมต้นและมัธยมปลายทั่วประเทศไทย",
+    "eligibility": "เปิดรับ: มัธยมต้น, มัธยมปลาย",
+    "officialWebsite": "https://www.thmathcompetition.example.org",
+    "tags": [
+      "คณิตศาสตร์",
+      "ประเทศไทย"
+    ],
+    "featured": false
+  },
+  {
+    "id": "national-math-olympiad",
+    "name": "National Mathematics Olympiad",
+    "organizer": "สอวน.",
+    "category": "Academic",
+    "field": "mathematics",
+    "fieldLabelTH": "คณิตศาสตร์",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Individual",
+    "status": "upcoming",
+    "educationLevel": [
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/national-math-olympiad/cover.svg",
+    "logo": "assets/competitions/national-math-olympiad/logo.svg",
+    "competitionDate": "2026-11-15",
+    "registrationDeadline": "2026-10-25T23:59:00",
+    "description": "การคัดเลือกตัวแทนประเทศไทยสู่เวทีคณิตศาสตร์โอลิมปิกนานาชาติ",
+    "eligibility": "เปิดรับ: มัธยมปลาย",
+    "officialWebsite": "https://www.posn.example.org",
+    "tags": [
+      "คณิตศาสตร์",
+      "โอลิมปิก",
+      "ตัวแทนประเทศ"
+    ],
+    "featured": false
+  },
+  {
+    "id": "national-football-youth-cup",
+    "name": "National Football Youth Cup",
+    "organizer": "สมาคมกีฬาฟุตบอลแห่งประเทศไทย",
+    "category": "Sports",
+    "field": "football",
+    "fieldLabelTH": "ฟุตบอล",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "Middle School",
+      "High School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/national-football-youth-cup/cover.svg",
+    "logo": "assets/competitions/national-football-youth-cup/logo.svg",
+    "competitionDate": "2026-10-09",
+    "registrationDeadline": "2026-09-18T23:59:00",
+    "description": "การแข่งขันฟุตบอลเยาวชนระดับประเทศ เปิดรับทีมโรงเรียนทั่วประเทศไทย",
+    "eligibility": "เปิดรับ: มัธยมต้น, มัธยมปลาย",
+    "officialWebsite": "https://www.thaifootball.example.org",
+    "tags": [
+      "ฟุตบอล",
+      "กีฬา",
+      "ทีม",
+      "ประเทศไทย"
+    ],
+    "featured": false
+  },
+  {
+    "id": "bangkok-marathon-junior",
+    "name": "Bangkok Marathon Junior Run",
+    "organizer": "กรุงเทพมหานคร",
+    "category": "Sports",
+    "field": "running",
+    "fieldLabelTH": "วิ่ง",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Individual",
+    "status": "open",
+    "educationLevel": [
+      "Primary",
+      "Middle School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/bangkok-marathon-junior/cover.svg",
+    "logo": "assets/competitions/bangkok-marathon-junior/logo.svg",
+    "competitionDate": "2026-10-24",
+    "registrationDeadline": "2026-10-03T23:59:00",
+    "description": "งานวิ่งมินิมาราธอนสำหรับเยาวชน ระยะ 5 กม. และ 10 กม. ในกรุงเทพมหานคร",
+    "eligibility": "เปิดรับ: ประถมศึกษา, มัธยมต้น",
+    "officialWebsite": "https://www.bangkokmarathon.example.org",
+    "tags": [
+      "วิ่ง",
+      "มาราธอน",
+      "ประเทศไทย"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thailand-hackathon-2026",
+    "name": "Thailand National Hackathon 2026",
+    "organizer": "depa สำนักงานส่งเสริมเศรษฐกิจดิจิทัล",
+    "category": "Academic",
+    "field": "programming",
+    "fieldLabelTH": "Programming",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "High School",
+      "University"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/thailand-hackathon-2026/cover.svg",
+    "logo": "assets/competitions/thailand-hackathon-2026/logo.svg",
+    "competitionDate": "2026-10-13",
+    "registrationDeadline": "2026-09-22T23:59:00",
+    "description": "แฮคกาธอน 48 ชั่วโมง ระดมทีมนักพัฒนาสร้างสรรค์นวัตกรรมแก้ปัญหาสังคมไทย",
+    "eligibility": "เปิดรับ: มัธยมปลาย, มหาวิทยาลัย",
+    "officialWebsite": "https://www.depa-hackathon.example.org",
+    "tags": [
+      "hackathon",
+      "Programming",
+      "ทีม",
+      "นวัตกรรม"
+    ],
+    "featured": false
+  },
+  {
+    "id": "national-robotics-youth-olympiad",
+    "name": "National Robotics Youth Olympiad",
+    "organizer": "สำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ",
+    "category": "Academic",
+    "field": "robotics",
+    "fieldLabelTH": "หุ่นยนต์",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Team",
+    "status": "closed",
+    "educationLevel": [
+      "Primary",
+      "Middle School"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/national-robotics-youth-olympiad/cover.svg",
+    "logo": "assets/competitions/national-robotics-youth-olympiad/logo.svg",
+    "competitionDate": "2026-08-22",
+    "registrationDeadline": "2026-08-01T23:59:00",
+    "description": "เวทีประลองหุ่นยนต์สำหรับนักเรียนประถมและมัธยมต้น เน้นความคิดสร้างสรรค์และการแก้ปัญหา",
+    "eligibility": "เปิดรับ: ประถมศึกษา, มัธยมต้น",
+    "officialWebsite": "https://www.nstda-robotics.example.org",
+    "tags": [
+      "หุ่นยนต์",
+      "STEM"
+    ],
+    "featured": false
+  },
+  {
+    "id": "bangkok-basketball-3x3",
+    "name": "Bangkok Basketball 3x3 Open",
+    "organizer": "สมาคมกีฬาบาสเกตบอลแห่งประเทศไทย",
+    "category": "Sports",
+    "field": "basketball",
+    "fieldLabelTH": "บาสเกตบอล",
+    "country": "ประเทศไทย",
+    "locationFilter": "Thailand",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "Open"
+    ],
+    "mode": "Offline",
+    "modeLabel": "Offline",
+    "badgeClass": "badge-offline",
+    "coverImage": "assets/competitions/bangkok-basketball-3x3/cover.svg",
+    "logo": "assets/competitions/bangkok-basketball-3x3/logo.svg",
+    "competitionDate": "2026-10-05",
+    "registrationDeadline": "2026-09-14T23:59:00",
+    "description": "การแข่งขันบาสเกตบอล 3x3 แบบเปิด รับสมัครทุกช่วงวัยในกรุงเทพมหานคร",
+    "eligibility": "เปิดรับ: เปิดรับทุกช่วงวัย",
+    "officialWebsite": "https://www.thaibasketball.example.org",
+    "tags": [
+      "บาสเกตบอล",
+      "3x3",
+      "เปิดรับทุกวัย"
+    ],
+    "featured": false
+  },
+  {
+    "id": "world-robotics-online-qualifiers",
+    "name": "World Robotics Championship — Online Qualifiers",
+    "organizer": "World Robotics Federation",
+    "category": "Academic",
+    "field": "robotics",
+    "fieldLabelTH": "หุ่นยนต์",
+    "country": "นานาชาติ",
+    "locationFilter": "Online",
+    "format": "Team",
+    "status": "open",
+    "educationLevel": [
+      "High School",
+      "University"
+    ],
+    "mode": "Online",
+    "modeLabel": "Online",
+    "badgeClass": "badge-online",
+    "coverImage": "assets/competitions/world-robotics-online-qualifiers/cover.svg",
+    "logo": "assets/competitions/world-robotics-online-qualifiers/logo.svg",
+    "competitionDate": "2026-10-30",
+    "registrationDeadline": "2026-10-09T23:59:00",
+    "description": "รอบคัดเลือกออนไลน์สู่การแข่งขันหุ่นยนต์ชิงแชมป์โลก เปิดรับทีมจากทุกประเทศผ่านระบบจำลอง",
+    "eligibility": "เปิดรับ: มัธยมปลาย, มหาวิทยาลัย",
+    "officialWebsite": "https://www.worldrobotics.example.org",
+    "tags": [
+      "หุ่นยนต์",
+      "ออนไลน์",
+      "รอบคัดเลือก"
+    ],
+    "featured": false
+  }
+]
