@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Comping — ฐานของคุณสำหรับทุกการแข่งขัน</title>
+<meta name="description" content="ค้นพบและติดตามการแข่งขันวิชาการและกีฬาจากทั่วโลกได้ในที่เดียว">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER — sticky top nav. Desktop gets a full nav row too.
+========================================================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container-wide header-inner">
+    <a href="index.html" class="brand" aria-label="Comping หน้าหลัก">
+      <img src="assets/logo.svg" alt="" class="brand-mark" width="40" height="40">
+      <div class="brand-text">
+        <span class="brand-name">Comping</span>
+        <span class="brand-subtitle">ฐานของคุณสำหรับทุกการแข่งขัน</span>
+      </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="เมนูหลัก">
+      <a href="index.html" class="desktop-nav-link desktop-nav-active">หน้าหลัก</a>
+      <a href="index.html" class="desktop-nav-link" data-nav-browse-all>การแข่งขัน</a>
+      <a href="index.html#categories" class="desktop-nav-link">หมวดหมู่</a>
+      <a href="favorites.html" class="desktop-nav-link">รายการโปรด</a>
+      <a href="profile.html" class="desktop-nav-link">โปรไฟล์</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="ค้นหา">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn has-badge" aria-label="การแจ้งเตือน">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.73 21a2 2 0 01-3.46 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="badge">3</span>
+      </button>
+      <a class="profile-btn" href="profile.html" aria-label="โปรไฟล์ของฉัน">
+        <img src="assets/icons/avatar-placeholder.svg" alt="" width="34" height="34">
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- =========================================================
+       1. HERO + SEARCH
+  ========================================================= -->
+  <section class="hero container-wide">
+    <div class="hero-copy">
+      <h1 class="hero-heading">
+        ค้นพบการแข่งขัน<br>
+        <span class="hero-heading-accent">ครั้งต่อไปของคุณ</span>
+      </h1>
+      <p class="hero-subtitle">
+        ค้นหาการแข่งขันวิชาการและกีฬา<br class="hero-subtitle-break">
+        จากทั่วโลกได้ในที่เดียว
+      </p>
+    </div>
+
+    <img src="assets/hero-illustration.svg" alt="ภาพประกอบแคมป์แห่งการแข่งขัน ภูเขา เต็นท์ หนังสือ และอุปกรณ์กีฬา" class="hero-illustration" width="340" height="300">
+
+    <div class="hero-search-wrap">
+      <form class="hero-search" role="search" id="heroSearchForm" autocomplete="off">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="hero-search-icon"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="heroSearchInput" placeholder="ค้นหาการแข่งขัน ชื่อ องค์กร หรือประเภท..." aria-label="ค้นหาการแข่งขัน" aria-expanded="false" aria-controls="searchSuggestions" role="combobox">
+        <button type="button" class="hero-search-clear" id="heroSearchClear" aria-label="ล้างคำค้นหา" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+      <div class="search-suggestions" id="searchSuggestions" role="listbox" hidden></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. QUICK CATEGORY NAVIGATION
+  ========================================================= -->
+  <section class="pills-section" aria-label="หมวดหมู่ยอดนิยม">
+    <div class="pills-scroll container-wide">
+      <button class="pill pill-active" data-nav-browse-all>ทั้งหมด</button>
+      <button class="pill" data-quick-field="programming">Programming</button>
+      <button class="pill" data-quick-field="mathematics">คณิตศาสตร์</button>
+      <button class="pill" data-quick-field="science">วิทยาศาสตร์</button>
+      <button class="pill" data-quick-field="robotics">หุ่นยนต์</button>
+      <button class="pill" data-quick-field="basketball">บาสเกตบอล</button>
+      <button class="pill" data-quick-field="football">ฟุตบอล</button>
+      <button class="pill" data-quick-field="running">วิ่ง</button>
+      <button class="pill" data-quick-field="swimming">ว่ายน้ำ</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SEARCH RESULTS — hidden until a search is submitted
+  ========================================================= -->
+  <section class="section search-results-section" id="searchResultsSection" hidden>
+    <div class="container-wide search-results-head">
+      <div class="search-results-heading">
+        <p class="search-results-label">ค้นหาสำหรับ</p>
+        <p class="search-results-query" id="searchResultsQuery"></p>
+        <p class="search-results-count" id="searchResultsCount">พบ 0 รายการแข่งขัน</p>
+      </div>
+
+      <div class="search-results-controls">
+        <button type="button" class="filter-open-btn" id="openFiltersBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          ตัวกรอง
+          <span class="filter-count-badge" id="activeFilterCount" hidden></span>
+        </button>
+
+        <select class="sort-select" id="sortSelect" aria-label="เรียงลำดับ">
+          <option value="relevance">เกี่ยวข้องที่สุด</option>
+          <option value="deadline">ปิดรับสมัครเร็วที่สุด</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-grid container-wide" id="resultsGrid"></div>
+
+    <div class="empty-state container-wide" id="emptyState" hidden>
+      <svg width="52" height="52" viewBox="0 0 24 24" fill="none" class="empty-state-icon"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="8" y1="8" x2="14" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="14" y1="8" x2="8" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <h3>ไม่พบการแข่งขัน</h3>
+      <p>ลองค้นหาด้วยคำอื่น หรือเลือกหมวดหมู่การแข่งขัน</p>
+      <button class="btn-view-details" id="viewAllBtn">ดูการแข่งขันทั้งหมด</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. FEATURED COMPETITIONS
+  ========================================================= -->
+  <section class="section featured-section reveal">
+    <div class="container-wide section-head">
+      <div>
+        <h2 class="section-title">การแข่งขันแนะนำ</h2>
+        <p class="section-subtitle">คัดสรรมาเพื่อคุณโดยทีม Comping</p>
+      </div>
+      <button class="see-all" data-nav-browse-all>ดูทั้งหมด <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="cards-scroll" id="competitionScroll">
+      <!-- populated dynamically from competitions.json (search.js) -->
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. CLOSING SOON — hidden entirely if nothing qualifies
+  ========================================================= -->
+  <section class="section closing-soon-section reveal">
+    <div class="container-wide section-head">
+      <div>
+        <h2 class="section-title">ใกล้ปิดรับสมัคร</h2>
+        <p class="section-subtitle">อย่าพลาดกำหนดการ สมัครก่อนหมดเวลา</p>
+      </div>
+    </div>
+    <div class="cards-scroll" id="closingSoonScroll">
+      <!-- populated dynamically -->
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. RECOMMENDED — surfaces the rest of the catalog
+  ========================================================= -->
+  <section class="section recommended-section reveal">
+    <div class="container-wide section-head">
+      <div>
+        <h2 class="section-title">แนะนำสำหรับคุณ</h2>
+        <p class="section-subtitle">การแข่งขันอื่น ๆ ที่น่าสนใจ</p>
+      </div>
+    </div>
+    <div class="results-grid container-wide" id="recommendedGrid">
+      <!-- populated dynamically -->
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. BROWSE BY CATEGORY
+  ========================================================= -->
+  <section class="section categories-section reveal" id="categories">
+    <div class="container-wide section-head">
+      <div>
+        <h2 class="section-title">หมวดหมู่การแข่งขัน</h2>
+        <p class="section-subtitle">เลือกดูตามประเภทที่คุณสนใจ</p>
+      </div>
+    </div>
+
+    <div class="container-wide categories-grid">
+      <button class="category-card" data-quick-category="Academic">
+        <img src="assets/categories/academic.svg" alt="">
+        <span>Academic</span>
+      </button>
+      <button class="category-card" data-quick-category="Sports">
+        <img src="assets/categories/sports.svg" alt="">
+        <span>Sports</span>
+      </button>
+      <button class="category-card" data-quick-field="mathematics">
+        <img src="assets/categories/olympiad.svg" alt="">
+        <span>Olympiads</span>
+      </button>
+      <button class="category-card" data-quick-field="programming">
+        <img src="assets/categories/hackathon.svg" alt="">
+        <span>Hackathons</span>
+      </button>
+      <button class="category-card" data-nav-browse-all>
+        <img src="assets/categories/school.svg" alt="">
+        <span>School Competitions</span>
+      </button>
+      <button class="category-card" data-quick-location="International">
+        <img src="assets/categories/international.svg" alt="">
+        <span>International</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. HELPFUL PLATFORM SECTION
+  ========================================================= -->
+  <section class="section why-section reveal">
+    <div class="container-wide section-head">
+      <div>
+        <h2 class="section-title">ทำไมต้อง Comping</h2>
+        <p class="section-subtitle">เพื่อนคู่คิดสำหรับทุกเส้นทางการแข่งขัน</p>
+      </div>
+    </div>
+
+    <div class="container-wide why-grid">
+      <div class="why-card">
+        <div class="why-icon" style="background:rgba(47,111,79,0.1); color:#2F6F4F;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>ค้นหา</h3>
+        <p>เจอการแข่งขันที่ใช่ จากหมวดหมู่ที่หลากหลายทั่วโลก</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:rgba(244,162,97,0.15); color:#F4A261;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>ติดตาม</h3>
+        <p>ไม่พลาดทุกกำหนดการ พร้อมแจ้งเตือนก่อนปิดรับสมัคร</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:rgba(111,174,217,0.15); color:#6FAED9;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>พัฒนา</h3>
+        <p>สะสมประสบการณ์และผลงาน เพื่อต่อยอดเส้นทางของคุณ</p>
+      </div>
+    </div>
+
+    <div class="container-wide stats-grid">
+      <div class="stat-card">
+        <span class="stat-number" data-target="10000" data-suffix="+">0</span>
+        <span class="stat-label">การแข่งขัน</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="80" data-suffix="+">0</span>
+        <span class="stat-label">ประเทศ</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="500" data-suffix="+">0</span>
+        <span class="stat-label">องค์กร</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER — desktop-visible, condensed on mobile above bottom nav
+========================================================= -->
+<footer class="site-footer">
+  <div class="container-wide footer-inner">
+    <div class="footer-brand">
+      <div class="brand" style="pointer-events:none;">
+        <img src="assets/logo.svg" alt="" class="brand-mark" width="36" height="36">
+        <div class="brand-text">
+          <span class="brand-name">Comping</span>
+        </div>
+      </div>
+      <p class="footer-tagline">ฐานของคุณสำหรับทุกการแข่งขัน — ค้นหา ติดตาม และพัฒนาไปกับเรา</p>
+    </div>
+
+    <nav class="footer-links" aria-label="ลิงก์ด่วน">
+      <a href="index.html">หน้าหลัก</a>
+      <a href="index.html" data-nav-browse-all>การแข่งขัน</a>
+      <a href="index.html#categories">หมวดหมู่</a>
+      <a href="favorites.html">รายการโปรด</a>
+      <a href="profile.html">โปรไฟล์</a>
+    </nav>
+  </div>
+  <div class="container-wide footer-bottom">
+    <p>© 2569 Comping. สร้างขึ้นเพื่อนักเรียนนักศึกษาทุกคน</p>
+  </div>
+</footer>
+
+<!-- =========================================================
+     FILTER BOTTOM SHEET (mobile) / side panel (desktop)
+========================================================= -->
+<div class="filter-sheet-backdrop" id="filterSheetBackdrop" hidden></div>
+<div class="filter-sheet" id="filterSheet" hidden role="dialog" aria-modal="true" aria-label="ตัวกรองการแข่งขัน">
+  <div class="filter-sheet-handle"></div>
+  <div class="filter-sheet-head">
+    <h2>ตัวกรอง</h2>
+    <button type="button" class="filter-sheet-close" id="closeFiltersBtn" aria-label="ปิดตัวกรอง">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="filter-sheet-body">
+    <div class="filter-group" data-group="category">
+      <span class="filter-group-label">หมวดหมู่</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="category" data-value="Academic">วิชาการ</button>
+        <button class="pill filter-pill" data-group="category" data-value="Sports">กีฬา</button>
+      </div>
+    </div>
+
+    <div class="filter-group" data-group="field">
+      <span class="filter-group-label">ประเภทการแข่งขัน</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="field" data-value="programming">Programming</button>
+        <button class="pill filter-pill" data-group="field" data-value="mathematics">Mathematics</button>
+        <button class="pill filter-pill" data-group="field" data-value="science">Science</button>
+        <button class="pill filter-pill" data-group="field" data-value="robotics">Robotics</button>
+        <button class="pill filter-pill" data-group="field" data-value="basketball">Basketball</button>
+        <button class="pill filter-pill" data-group="field" data-value="football">Football</button>
+        <button class="pill filter-pill" data-group="field" data-value="running">Running</button>
+        <button class="pill filter-pill" data-group="field" data-value="swimming">Swimming</button>
+      </div>
+    </div>
+
+    <div class="filter-group" data-group="locationFilter">
+      <span class="filter-group-label">สถานที่</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="locationFilter" data-value="Thailand">ประเทศไทย</button>
+        <button class="pill filter-pill" data-group="locationFilter" data-value="International">นานาชาติ</button>
+        <button class="pill filter-pill" data-group="locationFilter" data-value="Online">ออนไลน์</button>
+      </div>
+    </div>
+
+    <div class="filter-group" data-group="format">
+      <span class="filter-group-label">รูปแบบ</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="format" data-value="Individual">เดี่ยว</button>
+        <button class="pill filter-pill" data-group="format" data-value="Team">ทีม</button>
+      </div>
+    </div>
+
+    <div class="filter-group" data-group="status">
+      <span class="filter-group-label">สถานะ</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="status" data-value="open">เปิดรับสมัคร</button>
+        <button class="pill filter-pill" data-group="status" data-value="soon">ใกล้ปิดรับสมัคร</button>
+        <button class="pill filter-pill" data-group="status" data-value="closed">ปิดรับสมัคร</button>
+      </div>
+    </div>
+
+    <div class="filter-group" data-group="educationLevel">
+      <span class="filter-group-label">ระดับการศึกษา / อายุ</span>
+      <div class="filter-group-pills">
+        <button class="pill filter-pill" data-group="educationLevel" data-value="Primary">ประถม</button>
+        <button class="pill filter-pill" data-group="educationLevel" data-value="Middle School">มัธยมต้น</button>
+        <button class="pill filter-pill" data-group="educationLevel" data-value="High School">มัธยมปลาย</button>
+        <button class="pill filter-pill" data-group="educationLevel" data-value="University">มหาวิทยาลัย</button>
+        <button class="pill filter-pill" data-group="educationLevel" data-value="Open">เปิดทั่วไป</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="filter-sheet-footer">
+    <button type="button" class="filter-clear-btn" id="clearFiltersBtn">ล้างตัวกรอง</button>
+    <button type="button" class="filter-apply-btn" id="applyFiltersBtn">ใช้ตัวกรอง</button>
+  </div>
+</div>
+
+<!-- =========================================================
+     BOTTOM NAVIGATION (mobile) — fixed floating nav
+========================================================= -->
+<nav class="bottom-nav" aria-label="เมนูหลัก">
+  <a class="nav-item nav-active" href="index.html" data-nav="home">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 11l9-8 9 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>หน้าหลัก</span>
+  </a>
+  <button class="nav-item" data-nav="competitions" data-nav-browse-all>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 01-10 0V4z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 5H3v2a4 4 0 004 4M17 5h4v2a4 4 0 01-4 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>การแข่งขัน</span>
+  </button>
+  <button class="nav-item" data-nav="search">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span>ค้นหา</span>
+  </button>
+  <a class="nav-item" href="favorites.html" data-nav="favorites">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-9.5-8.5C.5 8.5 3 5 6.5 5c2 0 3.5 1.2 4.5 2.8C12 6.2 13.5 5 15.5 5 19 5 21.5 8.5 19.5 12.5 17 16.65 12 21 12 21z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span>รายการโปรด</span>
+  </a>
+  <a class="nav-item" href="profile.html" data-nav="profile">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2.2"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span>โปรไฟล์</span>
+  </a>
+</nav>
+
+<script src="countdown.js"></script>
+<script src="favorites.js"></script>
+<script src="card.js"></script>
+<script src="script.js"></script>
+<script src="search.js"></script>
+</body>
+</html>
